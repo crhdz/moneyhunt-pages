@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>CEX-DEX Spread Dashboard</title>
+  <link href="https://files.catbox.moe/" rel="self"/>
+  <updated>2026-07-01T16:14:19.975873+00:00</updated>
+  <id>urn:cex-dex-spread:2026-07-01 16:13:58 UTC</id>
+  <entry>
+    <title>ETH spread 0.1239%</title>
+    <id>urn:spread:ETH:2026-07-01 16:13:58 UTC</id>
+    <updated>2026-07-01T16:14:19.975900+00:00</updated>
+    <summary>Min $1617.8050 (coinbase) / Max $1619.8100 (bybit)</summary>
+  </entry>
+  <entry>
+    <title>BTC spread 0.2750%</title>
+    <id>urn:spread:BTC:2026-07-01 16:13:58 UTC</id>
+    <updated>2026-07-01T16:14:19.975914+00:00</updated>
+    <summary>Min $59994.9908 (dex) / Max $60160.0000 (bybit)</summary>
+  </entry>
+  <entry>
+    <title>SOL spread 0.1487%</title>
+    <id>urn:spread:SOL:2026-07-01 16:13:58 UTC</id>
+    <updated>2026-07-01T16:14:19.975924+00:00</updated>
+    <summary>Min $77.3350 (coinbase) / Max $77.4500 (kraken)</summary>
+  </entry>
+  <entry>
+    <title>XRP spread 0.1275%</title>
+    <id>urn:spread:XRP:2026-07-01 16:13:58 UTC</id>
+    <updated>2026-07-01T16:14:19.975931+00:00</updated>
+    <summary>Min $1.0590 (bitstamp) / Max $1.0604 (kraken)</summary>
+  </entry>
+</feed>

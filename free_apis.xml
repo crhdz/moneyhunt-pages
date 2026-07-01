@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Free Public APIs Directory v3</title>
+  <subtitle>33 free APIs across 17 categories at 2026-07-01 17:12Z</subtitle>
+  <link href="https://files.catbox.moe/z5_v3.html"/>
+  <link rel="self" href="https://files.catbox.moe/z5_v3_feed.xml"/>
+  <id>urn:moneyhunt:z5v3:2026-07-011712Z</id>
+  <updated>2026-07-01T17:12:10Z</updated>
+  <entry>
+    <title>[📖 Wikipedia/Wikimedia] Wikimedia Pageviews Top</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:8102616331351332860</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Top articles by view count — JSON — verified tick tick 14</summary>
+  </entry>
+  <entry>
+    <title>[📖 Wikipedia/Wikimedia] Wikipedia Recent Changes</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-1658267218314348435</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Real-time stream of all Wikipedia edits — JSON — verified tick tick 17</summary>
+  </entry>
+  <entry>
+    <title>[📖 Wikipedia/Wikimedia] Wikipedia Search</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-738702367182220128</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Full-text search of Wikipedia articles — JSON — verified tick tick 21</summary>
+  </entry>
+  <entry>
+    <title>[🟠 Hacker News] HN Top Stories</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-6003484712184402002</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Live top-500 HN IDs — JSON — verified tick tick 17</summary>
+  </entry>
+  <entry>
+    <title>[🟠 Hacker News] HN Show Stories</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-7268225507773750826</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Live Show HN IDs (filtered for project launches) — JSON — verified tick tick 21</summary>
+  </entry>
+  <entry>
+    <title>[🟠 Hacker News] HN Best Stories</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-3784671238859560542</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Live highest-voted recent — JSON — verified tick tick 21</summary>
+  </entry>
+  <entry>
+    <title>[🟠 Hacker News] HN Item</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:1330517225736910023</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Single item details (title, url, score, comments) — JSON — verified tick tick 17</summary>
+  </entry>
+  <entry>
+    <title>[🦋 Bluesky] Bluesky Get Popular Feed Generators</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-1270374664645971658</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Lists feed URIs (whats-hot, etc.) — needed to discover feed AT-URIs — JSON — verified tick tick 21</summary>
+  </entry>
+  <entry>
+    <title>[🦋 Bluesky] Bluesky Get Feed</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:3804170389064166617</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Real Bluesky feed (needs feed URI from getPopularFeedGenerators) — JSON — verified tick tick 21</summary>
+  </entry>
+  <entry>
+    <title>[🟣 Manifold] Manifold Markets List</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-6839152517462859021</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>List prediction markets (sort=`last-bet-time` or `volume-7-days`) — JSON — verified tick tick 21</summary>
+  </entry>
+  <entry>
+    <title>[🟣 Manifold] Manifold Market Detail</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-5010267654450347971</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Single market including bets/trades — JSON — verified tick tick 17</summary>
+  </entry>
+  <entry>
+    <title>[🐙 GitHub] GitHub Trending Page</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-7589016935074768497</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Daily trending repos (parse HTML) — HTML (no API needed) — verified tick tick 21</summary>
+  </entry>
+  <entry>
+    <title>[🐙 GitHub] GitHub Trending Repos JSON</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-785990172479524963</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Alternative JSON interface — JSON via 3rd party — verified tick unverified</summary>
+  </entry>
+  <entry>
+    <title>[👩‍💻 DEV.to] DEV.to Top Articles</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-664276850294464199</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Top articles by reactions/week — JSON — verified tick tick 17</summary>
+  </entry>
+  <entry>
+    <title>[🦞 Lobsters] Lobsters Hottest</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:2986001991402123726</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Hottest Lobsters posts — JSON — verified tick tick 17</summary>
+  </entry>
+  <entry>
+    <title>[🌿 Lemmy] Lemmy.world Hot Posts</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-204645258046117028</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Federated Reddit alternative hot posts — JSON — verified tick tick 21</summary>
+  </entry>
+  <entry>
+    <title>[🔮 Polymarket] Polymarket Gamma Search</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:3676946086237397326</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Search for prediction events (use this endpoint, not /events?q=) — JSON — verified tick tick 12</summary>
+  </entry>
+  <entry>
+    <title>[🔮 Polymarket] Polymarket Gamma Markets</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-4728373385302839415</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>List active markets with prices — JSON — verified tick tick 10</summary>
+  </entry>
+  <entry>
+    <title>[🔮 Polymarket] Polymarket CLOB Price</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:215855533295110776</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Live YES-side price for a token (token IDs in Gamma) — JSON — verified tick tick 8</summary>
+  </entry>
+  <entry>
+    <title>[🔮 Polymarket] Polymarket CLOB Book</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:1189867676917061724</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Order book for a token — JSON — verified tick tick 8</summary>
+  </entry>
+  <entry>
+    <title>[🇺🇸 PredictIt] PredictIt All Markets</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-6415714202884346978</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Full market snapshot (REQUIRE trailing slash + Mozilla User-Agent) — JSON — verified tick tick 18</summary>
+  </entry>
+  <entry>
+    <title>[💰 Crypto] CoinGecko Simple Price</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-1088011672271586992</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Spot crypto prices for many assets — JSON — verified tick tick 7</summary>
+  </entry>
+  <entry>
+    <title>[💰 Crypto] Coinbase Spot</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:5147714619344835399</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>BTC spot (or any other asset) — fastest single-asset price — JSON — verified tick tick 11</summary>
+  </entry>
+  <entry>
+    <title>[💰 Crypto] LiFi Cross-Chain Quote</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:886331712409226800</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Multi-chain DEX aggregator quotes — JSON — verified tick tick 20</summary>
+  </entry>
+  <entry>
+    <title>[💰 Crypto] ParaSwap Prices</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-6753850492102650633</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>DEX swap quotes across Uniswap V3 — JSON — verified tick tick 20</summary>
+  </entry>
+  <entry>
+    <title>[📈 Markets] Pinnacle Guest Matchups</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-1539027407358727649</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Sports schedule + moneyline (prices NOT included without key) — JSON — verified tick tick 11</summary>
+  </entry>
+  <entry>
+    <title>[📦 Hosting] catbox.moe Upload</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-924111276939818430</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Permanent public file URLs for HTML/JSON/Atom — free, anon, no auth — verified tick tick 15</summary>
+  </entry>
+  <entry>
+    <title>[📦 Hosting] da.gd Short URL</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:8577180892517306539</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Free anonymous URL shortener (no signup) — json/plain — verified tick tick 18</summary>
+  </entry>
+  <entry>
+    <title>[📦 Hosting] paste.rs</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:4067730924413034987</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Anonymous paste (no HTML rendering) — text/plain — verified tick tick 16</summary>
+  </entry>
+  <entry>
+    <title>[📚 Reference] Open Library Books</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-8212542352183507224</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Open-access book catalog metadata — JSON — verified tick tick 11</summary>
+  </entry>
+  <entry>
+    <title>[☀️ Weather] Open-Meteo</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:8499214038275212953</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Weather forecasts (no key) — JSON — verified tick tick 9</summary>
+  </entry>
+  <entry>
+    <title>[🌍 Geography] Nominatim OSM Geocoding</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:2561809120754048956</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Address → coords (and reverse) — JSON — verified tick tick 9</summary>
+  </entry>
+  <entry>
+    <title>[📰 News] Hacker News (Firebase)</title>
+    <link href="https://example.com"/>
+    <id>urn:moneyhunt:z5v3:-1115595610123312755</id>
+    <updated>2026-07-01T17:12:10Z</updated>
+    <summary>Tech/indie news consolidation — JSON — verified tick tick 17</summary>
+  </entry>
+</feed>

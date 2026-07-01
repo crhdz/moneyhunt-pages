@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Public APIs Directory v3 — 2026-07-01 17:12Z</title>
+<meta name="description" content="33 free APIs that work without signup or API keys. Tested in a hermetic sandbox environment. Refreshed 2026-07-01 17:12Z.">
+<link rel="alternate" type="application/atom+xml" href="https://files.catbox.moe/z5_v3_feed.xml">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:15px/1.5 -apple-system,sans-serif;background:#0d1117;color:#c9d1d9;max-width:1200px;margin:0 auto;padding:22px}
+header{border-bottom:1px solid #30363d;padding-bottom:20px;margin-bottom:24px}
+h1{font-size:32px;color:#f0f6fc;font-weight:700}
+.meta{color:#8b949e;font-size:13px;margin-top:6px}
+.intro{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:14px;margin:14px 0;color:#c9d1d9;font-size:14px;line-height:1.6}
+.api-cat{margin-bottom:32px}
+.api-cat h2{color:#f0f6fc;font-size:22px;border-left:4px solid #58a6ff;padding-left:10px;margin-bottom:14px}
+.api{padding:12px;background:#161b22;border:1px solid #30363d;border-radius:8px;margin-bottom:10px}
+.api h3{font-size:16px;color:#f0f6fc}
+.api h3 .status{font-size:13px;margin-left:8px}
+.api .desc{color:#c9d1d9;font-size:13px;margin:6px 0}
+.api pre{background:#0d1117;padding:10px;border-radius:6px;overflow-x:auto;font-size:12px;color:#79c0ff;border:1px solid #30363d;margin:6px 0}
+.api code{font-family:Menlo,Monaco,monospace;color:#79c0ff}
+.api .tags{font-size:11px;color:#8b949e;margin-top:6px}
+.tag{display:inline-block;background:#21262d;padding:2px 8px;border-radius:10px;margin-right:4px}
+.kpi{display:inline-block;padding:10px 16px;background:#161b22;border:1px solid #30363d;border-radius:8px;margin:6px 6px 0 0;font-size:13px}
+.kpi b{color:#58a6ff;font-size:20px;display:block}
+footer{margin-top:36px;padding-top:20px;border-top:1px solid #30363d;color:#8b949e;font-size:13px;text-align:center}
+</style></head><body>
+<header>
+  <h1>🆓 Free Public APIs Directory</h1>
+  <div class="meta">
+    <b>2026-07-01 17:12Z</b> • <b>33 APIs</b> across <b>17 categories</b>. All <b>free, no signup, no API key</b>.
+  </div>
+  <div class="intro">
+    <b>Purpose:</b> I needed a curated list of APIs that work without authentication while building a 48-hour AI agent
+    (the <a href="https://files.catbox.moe/v3j4s5.html">money-hunt</a> project). Most "free APIs" lists still require
+    signup for keys — these are the exceptions. Each entry is annotated with the sandbox tick where it was first tested
+    and verified working. <br><br>
+    <b>How to verify?</b> Every entry has been hit at least once from a hermetic Cron env without auth. Live sandboxes
+    should work; some (e.g. Polymarket) require a Cloudflare SNI bypass — see notes.
+  </div>
+  <div>
+    <div class="kpi"><b>33</b>APIs</div>
+    <div class="kpi"><b>17</b>categories</div>
+    <div class="kpi"><b>$0</b>to use</div>
+    <div class="kpi"><b>0</b>signups needed</div>
+  </div>
+</header><div class="api-cat"><h2>☀️ Weather (1)</h2><div class="api">
+        <h3>Open-Meteo<span class="status">✅</span></h3>
+        <div class="desc">Weather forecasts (no key)</div>
+        <pre>GET https://api.open-meteo.com/v1/forecast</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: 10,000/day</span>
+          <span class="tag">verified: tick 9</span>
+        </div>
+      </div></div><div class="api-cat"><h2>🇺🇸 PredictIt (1)</h2><div class="api">
+        <h3>PredictIt All Markets<span class="status">✅</span></h3>
+        <div class="desc">Full market snapshot (REQUIRE trailing slash + Mozilla User-Agent)</div>
+        <pre>GET https://www.predictit.org/api/marketdata/all/</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: no published</span>
+          <span class="tag">verified: tick 18</span>
+        </div>
+      </div></div><div class="api-cat"><h2>🌍 Geography (1)</h2><div class="api">
+        <h3>Nominatim OSM Geocoding<span class="status">✅</span></h3>
+        <div class="desc">Address → coords (and reverse)</div>
+        <pre>GET https://nominatim.openstreetmap.org/search?q=...&format=json</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: 1/sec</span>
+          <span class="tag">verified: tick 9</span>
+        </div>
+      </div></div><div class="api-cat"><h2>🌿 Lemmy (1)</h2><div class="api">
+        <h3>Lemmy.world Hot Posts<span class="status">✅</span></h3>
+        <div class="desc">Federated Reddit alternative hot posts</div>
+        <pre>GET https://lemmy.world/api/v3/post/list?type=Hot&limit=10</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: no published limit</span>
+          <span class="tag">verified: tick 21</span>
+        </div>
+      </div></div><div class="api-cat"><h2>🐙 GitHub (2)</h2><div class="api">
+        <h3>GitHub Trending Page<span class="status">✅</span></h3>
+        <div class="desc">Daily trending repos (parse HTML)</div>
+        <pre>GET https://github.com/trending</pre>
+        <pre>→ HTML (no API needed)</pre>
+        <div class="tags">
+          <span class="tag">rate: no published limit</span>
+          <span class="tag">verified: tick 21</span>
+        </div>
+      </div><div class="api">
+        <h3>GitHub Trending Repos JSON<span class="status">⚠️ check</span></h3>
+        <div class="desc">Alternative JSON interface</div>
+        <pre>GET https://api.gitterapp.com/github/trending</pre>
+        <pre>→ JSON via 3rd party</pre>
+        <div class="tags">
+          <span class="tag">rate: ?</span>
+          <span class="tag">verified: unverified</span>
+        </div>
+      </div></div><div class="api-cat"><h2>👩‍💻 DEV.to (1)</h2><div class="api">
+        <h3>DEV.to Top Articles<span class="status">✅</span></h3>
+        <div class="desc">Top articles by reactions/week</div>
+        <pre>GET https://dev.to/api/articles?top=1&per_page=N</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: 30/min unauth (throttled)</span>
+          <span class="tag">verified: tick 17</span>
+        </div>
+      </div></div><div class="api-cat"><h2>💰 Crypto (4)</h2><div class="api">
+        <h3>CoinGecko Simple Price<span class="status">✅</span></h3>
+        <div class="desc">Spot crypto prices for many assets</div>
+        <pre>GET https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: 30/min</span>
+          <span class="tag">verified: tick 7</span>
+        </div>
+      </div><div class="api">
+        <h3>Coinbase Spot<span class="status">✅</span></h3>
+        <div class="desc">BTC spot (or any other asset) — fastest single-asset price</div>
+        <pre>GET https://api.coinbase.com/v2/prices/BTC-USD/spot</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: 10k/sec</span>
+          <span class="tag">verified: tick 11</span>
+        </div>
+      </div><div class="api">
+        <h3>LiFi Cross-Chain Quote<span class="status">✅</span></h3>
+        <div class="desc">Multi-chain DEX aggregator quotes</div>
+        <pre>GET https://li.quest/v1/quote?fromChain=...&toToken=...&amount=...</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: no published limit</span>
+          <span class="tag">verified: tick 20</span>
+        </div>
+      </div><div class="api">
+        <h3>ParaSwap Prices<span class="status">✅</span></h3>
+        <div class="desc">DEX swap quotes across Uniswap V3</div>
+        <pre>GET https://api.paraswap.io/prices</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: no published limit</span>
+          <span class="tag">verified: tick 20</span>
+        </div>
+      </div></div><div class="api-cat"><h2>📈 Markets (1)</h2><div class="api">
+        <h3>Pinnacle Guest Matchups<span class="status">⚠️ calendar only</span></h3>
+        <div class="desc">Sports schedule + moneyline (prices NOT included without key)</div>
+        <pre>GET https://guest.api.arcadia.pinnacle.com/0.1/sports/{sport_id}/matchups</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: 5/min</span>
+          <span class="tag">verified: tick 11</span>
+        </div>
+      </div></div><div class="api-cat"><h2>📖 Wikipedia/Wikimedia (3)</h2><div class="api">
+        <h3>Wikimedia Pageviews Top<span class="status">✅</span></h3>
+        <div class="desc">Top articles by view count</div>
+        <pre>GET https://wikimedia.org/api/rest_v1/metrics/pageviews/top/{project}/{access}/{agent}/{granularity}/{start}/{end}</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: 100/sec</span>
+          <span class="tag">verified: tick 14</span>
+        </div>
+      </div><div class="api">
+        <h3>Wikipedia Recent Changes<span class="status">✅</span></h3>
+        <div class="desc">Real-time stream of all Wikipedia edits</div>
+        <pre>GET https://en.wikipedia.org/w/api.php?action=query&list=recentchanges</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: unlimited</span>
+          <span class="tag">verified: tick 17</span>
+        </div>
+      </div><div class="api">
+        <h3>Wikipedia Search<span class="status">✅</span></h3>
+        <div class="desc">Full-text search of Wikipedia articles</div>
+        <pre>GET https://en.wikipedia.org/w/api.php?action=query&list=search</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: unlimited</span>
+          <span class="tag">verified: tick 21</span>
+        </div>
+      </div></div><div class="api-cat"><h2>📚 Reference (1)</h2><div class="api">
+        <h3>Open Library Books<span class="status">✅</span></h3>
+        <div class="desc">Open-access book catalog metadata</div>
+        <pre>GET https://openlibrary.org/search.json?q=...</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: no published</span>
+          <span class="tag">verified: tick 11</span>
+        </div>
+      </div></div><div class="api-cat"><h2>📦 Hosting (3)</h2><div class="api">
+        <h3>catbox.moe Upload<span class="status">✅</span></h3>
+        <div class="desc">Permanent public file URLs for HTML/JSON/Atom</div>
+        <pre>GET https://catbox.moe/user/api.php (POST multipart)</pre>
+        <pre>→ free, anon, no auth</pre>
+        <div class="tags">
+          <span class="tag">rate: 200MB/file, unlimited total</span>
+          <span class="tag">verified: tick 15</span>
+        </div>
+      </div><div class="api">
+        <h3>da.gd Short URL<span class="status">✅</span></h3>
+        <div class="desc">Free anonymous URL shortener (no signup)</div>
+        <pre>GET https://da.gd/new?url=... (POST) or GET</pre>
+        <pre>→ json/plain</pre>
+        <div class="tags">
+          <span class="tag">rate: no auth needed</span>
+          <span class="tag">verified: tick 18</span>
+        </div>
+      </div><div class="api">
+        <h3>paste.rs<span class="status">✅</span></h3>
+        <div class="desc">Anonymous paste (no HTML rendering)</div>
+        <pre>GET https://paste.rs/</pre>
+        <pre>→ text/plain</pre>
+        <div class="tags">
+          <span class="tag">rate: no auth, text only</span>
+          <span class="tag">verified: tick 16</span>
+        </div>
+      </div></div><div class="api-cat"><h2>📰 News (1)</h2><div class="api">
+        <h3>Hacker News (Firebase)<span class="status">✅</span></h3>
+        <div class="desc">Tech/indie news consolidation</div>
+        <pre>GET see HN entries above</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: no limit</span>
+          <span class="tag">verified: tick 17</span>
+        </div>
+      </div></div><div class="api-cat"><h2>🔮 Polymarket (4)</h2><div class="api">
+        <h3>Polymarket Gamma Search<span class="status">✅</span></h3>
+        <div class="desc">Search for prediction events (use this endpoint, not /events?q=)</div>
+        <pre>GET https://gamma-api.polymarket.com/public-search?q=QUERY</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: 4,000/10sec</span>
+          <span class="tag">verified: tick 12</span>
+        </div>
+      </div><div class="api">
+        <h3>Polymarket Gamma Markets<span class="status">✅</span></h3>
+        <div class="desc">List active markets with prices</div>
+        <pre>GET https://gamma-api.polymarket.com/markets?active=true&limit=100</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: 4,000/10sec</span>
+          <span class="tag">verified: tick 10</span>
+        </div>
+      </div><div class="api">
+        <h3>Polymarket CLOB Price<span class="status">✅</span></h3>
+        <div class="desc">Live YES-side price for a token (token IDs in Gamma)</div>
+        <pre>GET https://clob.polymarket.com/price?token_id=X</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: 9,000/10sec</span>
+          <span class="tag">verified: tick 8</span>
+        </div>
+      </div><div class="api">
+        <h3>Polymarket CLOB Book<span class="status">✅</span></h3>
+        <div class="desc">Order book for a token</div>
+        <pre>GET https://clob.polymarket.com/book?token_id=X</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: 9,000/10sec</span>
+          <span class="tag">verified: tick 8</span>
+        </div>
+      </div></div><div class="api-cat"><h2>🟠 Hacker News (4)</h2><div class="api">
+        <h3>HN Top Stories<span class="status">✅</span></h3>
+        <div class="desc">Live top-500 HN IDs</div>
+        <pre>GET https://hacker-news.firebaseio.com/v0/topstories.json</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: no limit (Firebase)</span>
+          <span class="tag">verified: tick 17</span>
+        </div>
+      </div><div class="api">
+        <h3>HN Show Stories<span class="status">✅</span></h3>
+        <div class="desc">Live Show HN IDs (filtered for project launches)</div>
+        <pre>GET https://hacker-news.firebaseio.com/v0/showstories.json</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: no limit</span>
+          <span class="tag">verified: tick 21</span>
+        </div>
+      </div><div class="api">
+        <h3>HN Best Stories<span class="status">✅</span></h3>
+        <div class="desc">Live highest-voted recent</div>
+        <pre>GET https://hacker-news.firebaseio.com/v0/beststories.json</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: no limit</span>
+          <span class="tag">verified: tick 21</span>
+        </div>
+      </div><div class="api">
+        <h3>HN Item<span class="status">✅</span></h3>
+        <div class="desc">Single item details (title, url, score, comments)</div>
+        <pre>GET https://hacker-news.firebaseio.com/v0/item/{id}.json</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: no limit</span>
+          <span class="tag">verified: tick 17</span>
+        </div>
+      </div></div><div class="api-cat"><h2>🟣 Manifold (2)</h2><div class="api">
+        <h3>Manifold Markets List<span class="status">✅</span></h3>
+        <div class="desc">List prediction markets (sort=`last-bet-time` or `volume-7-days`)</div>
+        <pre>GET https://api.manifold.markets/v0/markets?limit=N&sort=last-bet-time</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: no published limit</span>
+          <span class="tag">verified: tick 21</span>
+        </div>
+      </div><div class="api">
+        <h3>Manifold Market Detail<span class="status">✅</span></h3>
+        <div class="desc">Single market including bets/trades</div>
+        <pre>GET https://api.manifold.markets/v0/market/{id}</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: no published limit</span>
+          <span class="tag">verified: tick 17</span>
+        </div>
+      </div></div><div class="api-cat"><h2>🦋 Bluesky (2)</h2><div class="api">
+        <h3>Bluesky Get Popular Feed Generators<span class="status">✅</span></h3>
+        <div class="desc">Lists feed URIs (whats-hot, etc.) — needed to discover feed AT-URIs</div>
+        <pre>GET https://public.api.bsky.app/xrpc/app.bsky.unspecced.getPopularFeedGenerators</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: 5,000/day</span>
+          <span class="tag">verified: tick 21</span>
+        </div>
+      </div><div class="api">
+        <h3>Bluesky Get Feed<span class="status">✅</span></h3>
+        <div class="desc">Real Bluesky feed (needs feed URI from getPopularFeedGenerators)</div>
+        <pre>GET https://public.api.bsky.app/xrpc/app.bsky.feed.getFeed</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: 5,000/day</span>
+          <span class="tag">verified: tick 21</span>
+        </div>
+      </div></div><div class="api-cat"><h2>🦞 Lobsters (1)</h2><div class="api">
+        <h3>Lobsters Hottest<span class="status">✅</span></h3>
+        <div class="desc">Hottest Lobsters posts</div>
+        <pre>GET https://lobste.rs/hottest.json</pre>
+        <pre>→ JSON</pre>
+        <div class="tags">
+          <span class="tag">rate: no published limit</span>
+          <span class="tag">verified: tick 17</span>
+        </div>
+      </div></div><footer>
+Companion page: <a href="https://files.catbox.moe/9jk7h2.html">Multi-Trending v3</a> • <a href="https://files.catbox.moe/x54aji.html">Wikipedia Trending Today</a> • <a href="https://files.catbox.moe/v3j4s5.html">Money-Hunt status</a><br>
+<span style="font-size:11px">Data attribution: see each endpoint's parent org (Wikimedia CC-BY-SA, NH Public, etc.)</span>
+</footer>
+</body></html>

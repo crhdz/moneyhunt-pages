@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CEX-DEX Spread Dashboard</title>
+<style>
+:root {
+  --bg: #0f172a;
+  --fg: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --border: #334155;
+  --green: #10b981;
+  --yellow: #facc15;
+  --red: #f87171;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  background: var(--bg);
+  color: var(--fg);
+  padding: 2rem;
+  line-height: 1.5;
+}
+.container { max-width: 1200px; margin: 0 auto; }
+h1 { color: var(--accent); margin-bottom: 0.5rem; }
+.meta { color: var(--muted); font-size: 0.85rem; margin-bottom: 2rem; }
+.kpis { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem; }
+.kpi {
+  background: #1e293b;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 1rem 1.25rem;
+  min-width: 140px;
+}
+.kpi-label { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; }
+.kpi-value { font-size: 1.25rem; font-weight: 600; margin-top: 0.25rem; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 0.6rem 0.8rem;
+  text-align: right;
+}
+th { background: #1e293b; color: var(--accent); }
+td.name { text-align: left; font-weight: 600; }
+td.na { color: var(--muted); }
+td.min { background: rgba(16, 185, 129, 0.2); color: var(--green); }
+td.max { background: rgba(248, 113, 113, 0.2); color: var(--red); }
+.spread-low { color: var(--green); font-weight: 600; }
+.spread-med { color: var(--yellow); font-weight: 600; }
+.spread-high { color: var(--red); font-weight: 700; }
+.note {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: #1e293b;
+  border-left: 3px solid var(--accent);
+  border-radius: 0.25rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.note strong { color: var(--accent); }
+.affiliate {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: #1e293b;
+  border-radius: 0.5rem;
+  font-size: 0.85rem;
+}
+.affiliate a { color: var(--accent); text-decoration: none; margin-right: 1rem; }
+.affiliate a:hover { text-decoration: underline; }
+footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>CEX-DEX Spread Dashboard</h1>
+  <div class="meta">Updated 2026-07-01 16:13:58 UTC &middot; 4 assets &middot; 7 venues &middot; <a href="cex_dex_feed.atom.xml" style="color:var(--accent)">Atom feed</a></div>
+
+  <div class="kpis">
+    <div class="kpi">
+      <div class="kpi-label">Venues Tracked</div>
+      <div class="kpi-value">7</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Assets</div>
+      <div class="kpi-value">4</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Largest Spread</div>
+      <div class="kpi-value">0.2750%</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Threshold (0.5%)</div>
+      <div class="kpi-value">0 hit</div>
+    </div>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Asset</th>
+        <th>Binance</th>
+        <th>Coinbase</th>
+        <th>Bitstamp</th>
+        <th>Kraken</th>
+        <th>Crypto.com</th>
+        <th>Bybit</th>
+        <th>DEX (UniV3)</th>
+        <th>Spread %</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="name">ETH</td><td class="">$1,619.7400</td><td class="min">$1,617.8050</td><td class="">$1,617.9500</td><td class="">$1,619.3500</td><td class="">$1,619.6400</td><td class="max">$1,619.8100</td><td class="">$1,618.3350</td><td class="spread-low">0.1239%</td></tr><tr><td class="name">BTC</td><td class="">$60,154.9900</td><td class="">$60,096.0250</td><td class="">$60,095.0500</td><td class="">$60,154.0000</td><td class="">$60,150.8600</td><td class="max">$60,160.0000</td><td class="min">$59,994.9908</td><td class="spread-low">0.2750%</td></tr><tr><td class="name">SOL</td><td class="">$77.4100</td><td class="min">$77.3350</td><td class="">$77.3500</td><td class="max">$77.4500</td><td class="">$77.4300</td><td class="">$77.4300</td><td class="na">N/A</td><td class="spread-low">0.1487%</td></tr><tr><td class="name">XRP</td><td class="">$1.0599</td><td class="">$1.0592</td><td class="min">$1.0590</td><td class="max">$1.0604</td><td class="">$1.0602</td><td class="">$1.0601</td><td class="na">N/A</td><td class="spread-low">0.1275%</td></tr>
+    </tbody>
+  </table>
+
+  <div class="note">
+    <strong>How to read this:</strong> Green = lowest price (buy here). Red = highest price (sell here).
+    <br><br>
+    <strong>Profitable arbitrage threshold:</strong> ~0.5% spread after accounting for withdrawal fees (~$2-10 per venue), gas ($0.10-1 per DEX tx), and slippage on $200+ orders.
+    <br><br>
+    <strong>At retail capital (&euro;200):</strong> Most spreads are well below threshold. The dashboard is informational for users with larger accounts.
+  </div>
+
+  <div class="affiliate">
+    <strong>Trade on the cheapest venue:</strong>
+    <a href="https://www.binance.com/register" target="_blank" rel="noopener">Binance</a>
+    <a href="https://www.coinbase.com/signup" target="_blank" rel="noopener">Coinbase</a>
+    <a href="https://www.kraken.com/sign-up" target="_blank" rel="noopener">Kraken</a>
+    <a href="https://www.bybit.com/invite" target="_blank" rel="noopener">Bybit</a>
+  </div>
+
+  <footer>
+    money-hunt &middot; tick 20 &middot; built with free public APIs<br>
+    Sources: api.binance.com, api.coinbase.com, bitstamp.net, api.kraken.com, api.crypto.com, api.bybit.com, api.paraswap.io
+  </footer>
+</div>
+</body>
+</html>

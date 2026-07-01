@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Multi-Trending v3</title>
+  <subtitle>78 items from 9 sources at 2026-07-01 17:10Z</subtitle>
+  <link href="https://files.catbox.moe/z4v3_html.html"/>
+  <link rel="self" href="https://files.catbox.moe/z4v3_feed.xml"/>
+  <id>urn:moneyhunt:z4v3:2026-07-011710Z</id>
+  <updated>2026-07-01T17:11:04Z</updated>
+  <entry>
+    <title>[🟠 Hacker News] For first time, a cell built from scratch grows and divides</title>
+    <link href="https://www.quantamagazine.org/for-the-first-time-a-cell-built-from-scratch-grows-and-divides-20260701/"/>
+    <id>urn:moneyhunt:z4v3:Hacker News:-1818902204105337263:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🟠 Hacker News] Physical disc production ending in Jan 2028 for new games on PlayStation</title>
+    <link href="https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles/"/>
+    <id>urn:moneyhunt:z4v3:Hacker News:1957218881772103042:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🟠 Hacker News] How We Made IPFS Content Publishing 10x Faster</title>
+    <link href="https://probelab.io/blog/optimistic-provide/"/>
+    <id>urn:moneyhunt:z4v3:Hacker News:-4482364541190067904:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🟧 HN Show] Show HN: GolemUI – The new paradigm for JavaScript forms</title>
+    <link href="https://golemui.com"/>
+    <id>urn:moneyhunt:z4v3:HN Show:-7998164671809688915:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🟧 HN Show] Show HN: PMB – local memory for coding agents that shows if it is used</title>
+    <link href="https://pmbai.dev"/>
+    <id>urn:moneyhunt:z4v3:HN Show:-1829438223746443129:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🟧 HN Show] Show HN: Pglayers – PostgreSQL extensions as stackable Docker layers</title>
+    <link href="https://github.com/pglayers/pglayers"/>
+    <id>urn:moneyhunt:z4v3:HN Show:2470308573603588699:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🟡 HN Best] Claude Code is steganographically marking requests</title>
+    <link href="https://thereallo.dev/blog/claude-code-prompt-steganography"/>
+    <id>urn:moneyhunt:z4v3:HN Best:-7440229671091305812:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🟡 HN Best] Claude Sonnet 5</title>
+    <link href="https://www.anthropic.com/news/claude-sonnet-5"/>
+    <id>urn:moneyhunt:z4v3:HN Best:1977123019627825077:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🟡 HN Best] Qwen 3.6 27B is the sweet spot for local development</title>
+    <link href="https://quesma.com/blog/qwen-36-is-awesome/"/>
+    <id>urn:moneyhunt:z4v3:HN Best:-680651091662867125:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🦞 Lobsters] What happened to the fight for the internet?</title>
+    <link href="https://dustycloud.org/blog/what-happened-to-the-fight-for-the-internet/"/>
+    <id>urn:moneyhunt:z4v3:Lobsters:6109562953840821288:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🦞 Lobsters] jj jj jj jj jj</title>
+    <link href="https://caiustheory.com/jj-jj-jj-jj-jj/"/>
+    <id>urn:moneyhunt:z4v3:Lobsters:-8417687994917980478:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🦞 Lobsters] Uruky - The Paid European Search Engine</title>
+    <link href="https://robheghan.prose.sh/26_06_30_uruky"/>
+    <id>urn:moneyhunt:z4v3:Lobsters:8800715545298726880:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[👩‍💻 DEV.to] From Harness Engineering to Evals:</title>
+    <link href="https://dev.to/dailycontext/from-harness-engineering-to-evals-4212"/>
+    <id>urn:moneyhunt:z4v3:DEV.to:-708341533460384016:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[👩‍💻 DEV.to] Play today’s game from Issue #2 of The Daily Context!</title>
+    <link href="https://dev.to/devteam/play-todays-game-from-issue-2-of-the-daily-context-epf"/>
+    <id>urn:moneyhunt:z4v3:DEV.to:4024478850002461942:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[👩‍💻 DEV.to] Reading Anthropic's "When AI Builds Itself" Changed How I Think About AI and Sof</title>
+    <link href="https://dev.to/hemapriya_kanagala/reading-anthropics-when-ai-builds-itself-changed-how-i-think-about-ai-and-software-engineering-3eh"/>
+    <id>urn:moneyhunt:z4v3:DEV.to:-1184372142524545316:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🟣 Manifold] Will Americans' confidence in newspapers decline in 2026, according to Gallup?</title>
+    <link href="https://manifold.markets/cash/will-americans-confidence-in-newspa-s52yzppyQy"/>
+    <id>urn:moneyhunt:z4v3:Manifold:8612534652459021048:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🟣 Manifold] Will Platner, El-Sayed, and Talarico all win their Senate seats?</title>
+    <link href="https://manifold.markets/PaperBoy/will-platner-elsayed-and-talarico-a"/>
+    <id>urn:moneyhunt:z4v3:Manifold:6492014739578297942:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🟣 Manifold] 🇧🇪BEL vs 🇸🇳SEN [World Cup '26]</title>
+    <link href="https://manifold.markets/ManifoldSports/bel-vs-sen-world-cup-26"/>
+    <id>urn:moneyhunt:z4v3:Manifold:8056123046930601862:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🦋 Bluesky] Leda</title>
+    <link href="https://bsky.app/profile/chimney1022.bsky.social/post/bafyreib6r6qao2lmogs"/>
+    <id>urn:moneyhunt:z4v3:Bluesky:9161110015292118731:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🦋 Bluesky] Dearest Grundy, the best dog in the world, passed on yesterday. How will I write</title>
+    <link href="https://bsky.app/profile/phoefsutton.bsky.social/post/bafyreih63i3fslkytcp"/>
+    <id>urn:moneyhunt:z4v3:Bluesky:5686707177663288773:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🦋 Bluesky] If you don’t think some asshole softball dad will humiliate a cisgender girl for</title>
+    <link href="https://bsky.app/profile/sicilianrick.bsky.social/post/bafyreifdwrw3ddbsnns"/>
+    <id>urn:moneyhunt:z4v3:Bluesky:-2147672311277066082:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🌿 Lemmy] MAGA Rep. Slammed After Tearfully Blaming Democrats For Having Trouble Accessing</title>
+    <link href="https://www.comicsands.com/cammack-democrats-florida-abortion-ban"/>
+    <id>urn:moneyhunt:z4v3:Lemmy:-4476174574925818041:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🌿 Lemmy] Bring back the cold, please.</title>
+    <link href="https://lemmy.world/pictrs/image/f07e2efe-3de8-45bb-b2f5-7f1d74701c23.jpeg"/>
+    <id>urn:moneyhunt:z4v3:Lemmy:5287352521622314633:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[🌿 Lemmy] BANG!</title>
+    <link href="https://sh.itjust.works/pictrs/image/d5795677-9c76-484e-9977-94c73dd98d4f.jpeg"/>
+    <id>urn:moneyhunt:z4v3:Lemmy:-8514791796631151360:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[📈 Wikipedia Trending] Erling Haaland</title>
+    <link href="https://en.wikipedia.org/wiki/Erling_Haaland"/>
+    <id>urn:moneyhunt:z4v3:Wikipedia Trending:29123929026764189:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[📈 Wikipedia Trending] .xyz</title>
+    <link href="https://en.wikipedia.org/wiki/.xyz"/>
+    <id>urn:moneyhunt:z4v3:Wikipedia Trending:-2639027738763024868:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+  <entry>
+    <title>[📈 Wikipedia Trending] Daveigh Chase</title>
+    <link href="https://en.wikipedia.org/wiki/Daveigh_Chase"/>
+    <id>urn:moneyhunt:z4v3:Wikipedia Trending:-5972565557013763435:2026-07-01</id>
+    <updated>2026-07-01T17:11:04Z</updated>
+  </entry>
+</feed>
